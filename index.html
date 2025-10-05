@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Tríada de la IA Confiable en Salud en Chile (2025-2026)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#0a0a0a;
+      --gold:#d4af37;
+      --muted:#6b7280;
+      --ring:#e5e7eb;
+      --blue:#003F5C;
+      --purple:#7A5195;
+      --pink:#EF5675;
+      --orange:#FFA600;
+      --magenta:#BC5090;
+    }
+    body{font-family:'Inter',sans-serif;}
+    .glass{background:#ffffffcc;backdrop-filter:blur(6px);border:1px solid var(--ring);}
+  </style>
+</head>
+<body class="bg-white text-[var(--ink)]">
+
+<header class="text-center py-10">
+  <h1 class="text-4xl md:text-5xl font-black text-[var(--blue)]">La Tríada de la IA Confiable en Salud en Chile</h1>
+  <h2 class="text-xl md:text-2xl font-bold text-[var(--purple)] mt-2">Ecosistema Regulatorio 2025–2026</h2>
+  <p class="max-w-3xl mx-auto mt-4 text-[var(--muted)]">
+    La regulación de la IA en salud en Chile se consolida sobre tres pilares fundamentales inspirados en estándares globales como el GDPR,
+    garantizando un uso lícito, seguro y ético de la tecnología.
+  </p>
+
+  <div class="mt-6 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white border border-[var(--ring)] shadow-sm">
+    <img src="assets/italo.jpg" alt="Italo Campos Montenegro" class="w-14 h-14 rounded-full border-2" style="border-color: var(--gold); object-fit: cover;">
+    <div class="text-left leading-tight">
+      <span class="font-semibold block">Italo Campos Montenegro</span>
+      <span class="text-[var(--muted)] text-sm">Académico UVM</span>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 md:px-8 pb-16">
+<section id="pilares" class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 mt-10">
+  <article class="glass rounded-2xl p-6 shadow hover:shadow-md transition">
+    <h3 class="text-2xl font-black mb-3 text-[var(--orange)] flex items-center gap-2">🔐 PILAR 1: Licitud</h3>
+    <p class="font-semibold text-[var(--purple)] mb-1">Protección de Datos Personales</p>
+    <p class="text-[var(--muted)] mb-4">Define el “QUÉ” se protege y establece la base legal para usar datos sensibles. Foco en privacidad y consentimiento informado.</p>
+    <ul class="text-sm space-y-2">
+      <li><strong class="text-[var(--blue)]">Legislación Clave:</strong> Ley N.º 21.719, alineada con GDPR.</li>
+      <li><strong class="text-[var(--blue)]">Nueva Institución:</strong> Agencia de Protección de Datos Personales.</li>
+      <li><strong class="text-[var(--blue)]">Principios:</strong> Transparencia y Privacidad por Diseño.</li>
+      <li><strong class="text-[var(--blue)]">Vigencia General:</strong> 1 de diciembre de 2026.</li>
+    </ul>
+    <div class="mt-6 text-center">
+      <h4 class="font-bold text-[var(--blue)] mb-2">Derechos del Paciente (ARCO+P)</h4>
+      <div class="w-full max-w-sm mx-auto h-64"><canvas id="derechosChart"></canvas></div>
+    </div>
+  </article>
+  <article class="glass rounded-2xl p-6 shadow hover:shadow-md transition">
+    <h3 class="text-2xl font-black mb-3 text-[var(--pink)] flex items-center gap-2">🛡️ PILAR 2: Ciberseguridad</h3>
+    <p class="font-semibold text-[var(--purple)] mb-1">Resiliencia Operacional</p>
+    <p class="text-[var(--muted)] mb-4">Define el “CÓMO” se protegen los datos, asegurando infraestructura y continuidad operativa en salud.</p>
+    <ul class="text-sm space-y-2">
+      <li><strong class="text-[var(--blue)]">Legislación Clave:</strong> Ley N.º 21.663.</li>
+      <li><strong class="text-[var(--blue)]">Clasificación:</strong> Salud como “Servicio Esencial”.</li>
+      <li><strong class="text-[var(--blue)]">Estándar Requerido:</strong> SGSI (ISO/IEC 27001).</li>
+      <li><strong class="text-[var(--blue)]">Deber Inmediato:</strong> Notificación de incidentes críticos desde 1 de marzo de 2025.</li>
+    </ul>
+    <div class="mt-6 text-center rounded-lg p-6" style="background:#111;color:white;">
+      <h4 class="font-bold text-base">Riesgo por Infracción</h4>
+      <p class="text-5xl font-black my-1" style="color:var(--gold);">20.000</p>
+      <p class="text-sm opacity-90">UTM de multa para operadores esenciales.</p>
+    </div>
+  </article>
+  <article class="glass rounded-2xl p-6 shadow hover:shadow-md transition">
+    <h3 class="text-2xl font-black mb-3 text-[var(--purple)] flex items-center gap-2">🤝 PILAR 3: Confianza</h3>
+    <p class="font-semibold text-[var(--purple)] mb-1">Ética y Gobernanza en IA</p>
+    <p class="text-[var(--muted)] mb-4">Asegura supervisión humana, transparencia y seguridad del paciente en cada etapa.</p>
+    <ul class="text-sm space-y-2">
+      <li><strong class="text-[var(--blue)]">1. Supervisión Humana:</strong> El personal clínico debe mantener el control final.</li>
+      <li><strong class="text-[var(--blue)]">2. Gobernanza y Evaluación:</strong> Comité y Evaluaciones de Impacto Ético (EIA) validadas clínicamente.</li>
+      <li><strong class="text-[var(--blue)]">3. Monitoreo Continuo:</strong> Vigilancia posdespliegue y mejora ética continua.</li>
+      <li><strong class="text-[var(--blue)]">Referentes Globales:</strong> OCDE, UNESCO y OMS.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="timeline" class="glass rounded-2xl p-6 md:p-8 mt-10">
+  <h3 class="text-2xl md:text-3xl font-black text-center text-[var(--blue)] mb-6">Línea de Tiempo Regulatoria</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div><p class="text-[var(--purple)] font-semibold">Dic. 2024</p><p>Aprobación de la Ley N.º 21.719 de Protección de Datos.</p></div>
+    <div><p class="text-[var(--pink)] font-semibold">Ene. 2025</p><p>Entrada en vigor progresiva de la Ley N.º 21.663 de Ciberseguridad.</p></div>
+    <div><p class="text-[var(--magenta)] font-semibold">Mar. 2025</p><p>Inicio del reporte obligatorio de incidentes críticos en servicios esenciales.</p></div>
+    <div><p class="text-[var(--blue)] font-semibold">Dic. 2026</p><p>Entrada en vigor general de la Ley de Protección de Datos.</p></div>
+  </div>
+</section>
+
+<section class="glass rounded-2xl p-6 md:p-8 mt-10 text-center">
+  <h3 class="text-2xl md:text-3xl font-black mb-3 text-[var(--blue)]">Conclusión: Un Proceso Regulado</h3>
+  <p class="max-w-3xl mx-auto text-[var(--muted)] text-lg">
+    La convergencia de la licitud, la seguridad y la confianza transforma la IA en salud:
+    un <strong class="text-[var(--purple)]">proceso regulado</strong> que garantiza
+    el <strong class="text-[var(--pink)]">beneficio clínico</strong> y la
+    <strong class="text-[var(--orange)]">seguridad del paciente</strong>.
+  </p>
+</section>
+</main>
+
+<footer class="mt-10 border-t border-[var(--ring)] text-center py-4 text-sm text-[var(--muted)]">
+  © 2025 · Infografía académica — <strong>Italo Campos Montenegro</strong>, Académico UVM
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const ctx = document.getElementById('derechosChart');
+  new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: ['Acceso', 'Rectificación', 'Supresión', 'Oposición', 'Portabilidad'],
+      datasets: [{
+        data: [1,1,1,1,1],
+        backgroundColor:['#003F5C','#7A5195','#EF5675','#FF764A','#FFA600'],
+        borderColor:'#fff',
+        borderWidth:3
+      }]
+    },
+    options: {
+      responsive:true,
+      maintainAspectRatio:false,
+      cutout:'62%',
+      plugins:{legend:{position:'bottom',labels:{font:{size:12}}}}
+    }
+  });
+});
+</script>
+
+</body>
+</html>
